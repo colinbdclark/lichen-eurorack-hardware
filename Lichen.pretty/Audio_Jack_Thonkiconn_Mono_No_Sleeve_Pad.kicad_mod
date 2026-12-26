@@ -1,0 +1,282 @@
+(footprint "Audio_Jack_Thonkiconn_Mono_No_Sleeve_Pad"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "Thonkiconn mono jack, vertical, without a pad for the sleeve. Place it so that its sleeve pin shares the sleeve pad of the jack next to it")
+	(tags "WQP-PJ398SM WQP-PJ301M-12 TRS 3.5mm mono vertical jack thonkiconn qingpu")
+	(property "Reference" "REF**"
+		(at -2.9 -5.1 0)
+		(layer "F.SilkS")
+		(uuid "89d79022-6797-489c-ae5f-9fd773113e5c")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "Audio_Jack_Thonkiconn_Mono_No_Sleeve_Pad"
+		(at 0 1.48 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "092f0492-c0d3-4abd-911b-481e88904786")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" "https://www.thonk.co.uk/wp-content/uploads/2018/07/Thonkiconn_Jack_Datasheet-new.jpg"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "6190aa58-13f8-419d-9574-b61f532c97c9")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "Audio Jack, 2 Poles (Mono / TS), Switched T Pole (Normalling)"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "cc69d7ab-2adf-4e9e-ace0-b3b170aeeb8b")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(fp_line
+		(start 4.5 4.5)
+		(end 4.5 -6)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "49623e1e-747d-4b2f-9fe3-94fd990f155d")
+	)
+	(fp_line
+		(start 0.8 -6)
+		(end 4.5 -6)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "d34f57d2-0cb2-4129-b410-85308eb852f9")
+	)
+	(fp_line
+		(start 0.72 4.5)
+		(end 4.5 4.5)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "97fe6b54-b3b7-4dff-82eb-d016a5dab1cc")
+	)
+	(fp_line
+		(start -4.5 4.5)
+		(end -0.72 4.5)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "f0e72500-5f49-41d8-9927-d511e673f8cb")
+	)
+	(fp_line
+		(start -4.5 4.5)
+		(end -4.5 -6)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "3a02135a-6479-455e-a368-15a9247dd95e")
+	)
+	(fp_line
+		(start -4.5 -6)
+		(end -0.8 -6)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "7adb42c9-213c-4579-8c6e-df251e2565a5")
+	)
+	(fp_line
+		(start 4.5 -6)
+		(end 4.5 4.4)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "a9593547-f89b-4051-8119-d949e452f603")
+	)
+	(fp_line
+		(start -4.5 4.45)
+		(end 4.5 4.45)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "2474abe2-0a67-4a32-adf5-4192bab4b092")
+	)
+	(fp_line
+		(start -4.5 -6)
+		(end 4.5 -6)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "49e5005e-0705-4f60-8edc-3d984eab501f")
+	)
+	(fp_line
+		(start -4.5 -6)
+		(end -4.5 4.4)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "726fcaab-0afc-4564-b705-cc06c7f3d1e8")
+	)
+	(fp_circle
+		(center 0 0)
+		(end -1.8 0)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "6f5d113d-a06d-45c8-91f3-e512b0c26e1f")
+	)
+	(fp_circle
+		(center 0 0)
+		(end -1.8 0)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "17a725cf-a4c1-4d55-bed1-18d6d0f50d76")
+	)
+	(fp_rect
+		(start -4.8 -6.3)
+		(end 4.8 4.8)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "a37c21cf-14e7-48f6-a6e0-4c48048e98e3")
+	)
+	(fp_text user "KEEPOUT"
+		(at 0 0)
+		(layer "Cmts.User")
+		(uuid "3705dbb5-e01e-409a-a33b-d68dd8b7c1ad")
+		(effects
+			(font
+				(size 0.4 0.4)
+				(thickness 0.051)
+			)
+		)
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 -1.52)
+		(layer "F.Fab")
+		(uuid "2ccca480-9a36-48bd-97ec-ddb1d95f3225")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "T" thru_hole circle
+		(at 0 -4.92)
+		(size 2 2)
+		(drill 1.1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "99da4d27-bc1b-4e48-8396-446173b14fc1")
+	)
+	(pad "TN" thru_hole circle
+		(at 0 3.38)
+		(size 2 2)
+		(drill 1.1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "22faa59f-e666-46d9-b883-a527e67fa2d8")
+	)
+	(zone
+		(net 0)
+		(net_name "")
+		(layer "F.Cu")
+		(uuid "0068beb2-a266-4118-b68b-627fdb247bba")
+		(hatch full 0.508)
+		(connect_pads
+			(clearance 0)
+		)
+		(min_thickness 0.254)
+		(filled_areas_thickness no)
+		(keepout
+			(tracks not_allowed)
+			(vias not_allowed)
+			(pads not_allowed)
+			(copperpour not_allowed)
+			(footprints not_allowed)
+		)
+		(placement
+			(enabled no)
+			(sheetname "")
+		)
+		(fill
+			(thermal_gap 0.508)
+			(thermal_bridge_width 0.508)
+		)
+		(polygon
+			(pts
+				(xy 1.5 0)
+				(xy 1.299 0.75)
+				(xy 0.75 1.299)
+				(xy 0 1.5)
+				(xy -0.75 1.299)
+				(xy -1.299 0.75)
+				(xy -1.5 0)
+				(xy -1.299 -0.75)
+				(xy -0.75 -1.299)
+				(xy 0 -1.5)
+				(xy 0.75 -1.299)
+				(xy 1.299 -0.75)
+			)
+		)
+	)
+	(embedded_fonts no)
+	(model "${LICHEN_KICAD_DIR}/Lichen.3dshapes/PJ398SM.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

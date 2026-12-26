@@ -7568,7 +7568,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Lichen:AudioJack_WQP518MA_No_S"
+		(property "Footprint" "Lichen:Audio_Jack_Thonkiconn_Mono_No_Sleeve_Pad"
 			(at 111.76 17.78 0)
 			(effects
 				(font
@@ -8581,7 +8581,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Lichen:AudioJack_WQP518MA_No_S"
+		(property "Footprint" "Lichen:Audio_Jack_Thonkiconn_Mono_No_Sleeve_Pad"
 			(at 146.05 195.58 0)
 			(effects
 				(font
@@ -9390,7 +9390,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Lichen:AudioJack_WQP518MA_No_S"
+		(property "Footprint" "Lichen:Audio_Jack_Thonkiconn_Mono_No_Sleeve_Pad"
 			(at 80.01 17.78 0)
 			(effects
 				(font
@@ -10861,7 +10861,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Lichen:AudioJack_WQP518MA_No_S"
+		(property "Footprint" "Lichen:Audio_Jack_Thonkiconn_Mono_No_Sleeve_Pad"
 			(at 146.05 184.15 0)
 			(effects
 				(font
@@ -11405,7 +11405,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Lichen:AudioJack_WQP518MA_No_S"
+		(property "Footprint" "Lichen:Audio_Jack_Thonkiconn_Mono_No_Sleeve_Pad"
 			(at 143.51 17.78 0)
 			(effects
 				(font
@@ -14067,7 +14067,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Lichen:AudioJack_WQP518MA_No_S"
+		(property "Footprint" "Lichen:Audio_Jack_Thonkiconn_Mono_No_Sleeve_Pad"
 			(at 48.26 17.78 0)
 			(effects
 				(font

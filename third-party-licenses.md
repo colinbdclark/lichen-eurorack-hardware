@@ -10,7 +10,6 @@ These parts are from the [Winterbloom KiCad library](https://github.com/wntrblm/
 |:---|:---|
 | Footprint `MountingHole_M3_Slotted_Eurorack` | Converted to the KiCad 9 format, with a new description |
 | Footprint `Miniature_Switch_SPDT_2.54MM` | Converted to the KiCad 9 format, with a new description |
-| Footprint `AudioJack_WQP518MA_No_S` | Converted to the KiCad 9 format, with a new description and a different 3D model |
 | Symbols `LM4040-10`, `MCP4728`, `MCP6002`, and `MCP6004` | Different part numbers and supplier fields |
 | Symbols `Eurorack_Power_2x5P_Shrouded_TH`, `Eurorack_Power_SMD`, and `Eurorack_Power_TH` | Renamed from `Eurorack_Power`, with different footprints and supplier fields |
 
